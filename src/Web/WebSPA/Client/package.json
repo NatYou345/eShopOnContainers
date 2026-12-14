@@ -38,7 +38,7 @@
     "@microsoft/signalr": "^8.0.7",
     "@ng-bootstrap/ng-bootstrap": "^20.0.0",
     "@popperjs/core": "^2.11.8",
-    "bootstrap": "^5.3.3",
+    "bootstrap": "^5.3.9",
     "core-js": "^3.39.0",
     "font-awesome": "^4.7.0",
     "ngx-toastr": "^19.0.0",
